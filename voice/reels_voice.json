@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "ta-in-advisor-5",
+ "style": "warm, casual, slightly teasing, like chatting with family at home",
+ "mix": "-14 LUFS, water and motor 10 dB lower under the voice"
+}
